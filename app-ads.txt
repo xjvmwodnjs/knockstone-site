@@ -1,0 +1,3 @@
+# app-ads.txt for 픽셀 알까기 (Knockstone)
+# Replace pub-0000000000000000 with your real Google AdMob publisher ID before publishing.
+google.com, pub-0000000000000000, DIRECT, f08c47fec0942fa0

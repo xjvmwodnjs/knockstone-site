@@ -1,0 +1,92 @@
+{
+  "_todo": "TODO: Temporary placeholder rate table derived from docs/DESIGN-v4.md §2, §9, §10 and §11 until T-033 merges src/sim/gacha.ts. Once src/sim/gacha.ts exports BOX_RATES, scripts/gen-probability.mjs reads src/sim/gacha.ts automatically.",
+  "source": "docs/DESIGN-v4.md §2, §9, §10, §11 (site/probability.json 임시 확률표)",
+  "grades": [
+    { "grade": 1, "name": "일반", "label": "★1 일반", "source": "코인 상점", "budget": "0–3" },
+    { "grade": 2, "name": "고급", "label": "★2 고급", "source": "코인 상점 · 기본 상자", "budget": "4–6" },
+    { "grade": 3, "name": "희귀", "label": "★3 희귀", "source": "코인 상점 · 기본 상자 · 별빛 상자", "budget": "7–10" },
+    { "grade": 4, "name": "영웅", "label": "★4 영웅", "source": "코인 상점 · 뽑기 상자", "budget": "11–14" },
+    { "grade": 5, "name": "전설", "label": "★5 전설", "source": "뽑기 상자 전용", "budget": "15–18 + 패시브" },
+    { "grade": 6, "name": "신화", "label": "★6 신화", "source": "프리즘 (보석 확정 구매 전용)", "budget": "19–21 + 강화 패시브" }
+  ],
+  "boxes": {
+    "basic": {
+      "name": "기본 상자",
+      "ticket": "무료 뽑기권 (free)",
+      "cost": "무료 뽑기권 1장 (일일 무료 뽑기 · 출석 · 미션 · 1-5 클리어 보상)",
+      "pityRule": "천장 없음",
+      "countsPity": false,
+      "rates": {
+        "2": 0.55,
+        "3": 0.37,
+        "4": 0.075,
+        "5": 0.005
+      },
+      "notes": "★2 고급은 코인 상점 돌 풀, ★3 희귀는 코인 상점·뽑기 돌 혼합 풀입니다. 중복 코인 상점 돌은 코인 가격의 50%를 환급하며, 중복 뽑기 돌은 각성(0→5) 후 별가루로 전환됩니다."
+    },
+    "starlight": {
+      "name": "별빛 상자",
+      "ticket": "별빛 뽑기권 (standard) 또는 보석",
+      "cost": "1회 보석 100개 또는 별빛 뽑기권 1장 · 10회 보석 900개",
+      "pityRule": "46회부터 소프트 천장(+6%p/회), 60회 ★5 전설 확정 · 10회 시 ★4 영웅 이상 최소 1개 확정",
+      "countsPity": true,
+      "rates": {
+        "3": 0.85,
+        "4": 0.13,
+        "5": 0.02
+      },
+      "notes": "★5 전설 등장 시 50% 확률로 픽업 대상이 등장하며, 픽업 외 ★5 전설 등장 시 다음 ★5 전설은 100% 픽업 확정입니다."
+    },
+    "r4": {
+      "name": "★4 확정",
+      "ticket": "★4 확정 뽑기권 (r4)",
+      "cost": "★4 확정 뽑기권 1장 (2-10 클리어 보상 · 출석 28일차 · 스타터 팩 · 챕터 마일스톤)",
+      "pityRule": "천장 카운터 미변경",
+      "countsPity": false,
+      "rates": {
+        "4": 0.9,
+        "5": 0.1
+      },
+      "notes": "★4 영웅 이상이 확정 등장합니다(★5 전설 10%). 별빛 상자 천장 카운터에는 영향을 주지 않습니다."
+    },
+    "r5": {
+      "name": "★5 확정",
+      "ticket": "★5 확정 뽑기권 (r5)",
+      "cost": "★5 확정 뽑기권 1장 (상위 팩 · 도감 30종/시즌 대형 마일스톤)",
+      "pityRule": "천장 카운터 미변경",
+      "countsPity": false,
+      "rates": {
+        "5": 1.0
+      },
+      "notes": "상시 ★5 전설 풀에서 1종이 100% 확정 등장합니다. 별빛 상자 천장 카운터에는 영향을 주지 않습니다."
+    }
+  },
+  "starlightPity": {
+    "softPityStart": 46,
+    "softPityStep": 0.06,
+    "hardPity": 60,
+    "featuredRate5": 0.5,
+    "featuredRate4": 0.5,
+    "pullCostGems": 100,
+    "tenPullCostGems": 900
+  },
+  "duplicates": {
+    "maxAwaken": 5,
+    "coinDuplicateRefundRate": 0.5,
+    "dust": {
+      "3": 5,
+      "4": 20,
+      "5": 100
+    },
+    "exchange": {
+      "4": 150,
+      "5": 600
+    }
+  },
+  "pools": {
+    "3": 32,
+    "4": 20,
+    "5": 8,
+    "6": 4
+  }
+}
