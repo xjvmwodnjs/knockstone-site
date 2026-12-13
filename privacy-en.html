@@ -22,17 +22,21 @@
         <nav class="language-links" aria-label="Language"><a class="btn" href="privacy.html" lang="ko">한국어</a> <a class="btn btn-gold" href="privacy-en.html" lang="en" aria-current="page">English</a> <a class="btn" href="privacy-ja.html" lang="ja">日本語</a> <a class="btn" href="privacy-zh.html" lang="zh-Hans">简体中文</a></nav>
       </header>
       <article id="en" class="card">
-        <p class="meta">Effective December 9, 2026 · Developer: Jawen</p>
-        <p><strong>Knockstone</strong> (developed by Jawen) does not require email addresses, phone numbers, or real names to play. We collect and process only the minimum data needed to run the game, online multiplayer, cloud saves, in-app purchases, and mobile advertising.</p>
+        <p class="meta">Effective December 13, 2026 (previous version: December 9, 2026) · Developer: Jawen</p>
+        <p><strong>Knockstone</strong> (developed by Jawen) does not require email addresses, phone numbers, or real names to play. We process only the data below, which is needed to run the game, online multiplayer, cloud saves, in-app purchases, abuse prevention, and mobile advertising.</p>
 
         <h3>1. Data We Process</h3>
         <ul>
           <li><strong>Anonymous Account ID</strong>: A randomly generated 128-bit anonymous ID and a server-side hashed secret. On PC (Steam), we authenticate using your Steam ID (<code>steam:&lt;steamid&gt;</code>) via Steamworks.</li>
-          <li><strong>Nickname &amp; Match Data</strong>: Player-chosen nickname, Glicko-2 rating/tier, win/loss/draw totals, and recent ranked match summaries.</li>
+          <li><strong>Google / Apple Sign-In Link (Optional)</strong>: If you link a Google or Apple account in Settings, the app sends the ID token issued by that sign-in service to our server for verification. The server stores only the provider (Google/Apple), that service’s account identifier (<code>sub</code>), and when the link was made, together with your game account. The ID token may contain account details such as your email address and name; the server handles them in memory only while verifying the token and does not store them.</li>
+          <li><strong>Nickname &amp; Match Data</strong>: Player-chosen nickname, Glicko-2 rating/tier, win/loss/draw totals, and recent ranked match summaries. For matches against other people, we keep the opponent’s account ID and match times for the last 24 hours only, to reduce rewards for repeated matches against the same opponent.</li>
+          <li><strong>Daily Shot &amp; Weekly Challenge Records</strong>: For each Daily Shot number, when you first opened it, when you cleared it, the shots you used, and your stars. For the Weekly Challenge, when you opened, cleared, and claimed it.</li>
+          <li><strong>Stage Clear Records</strong>: Stars per stage and which clear rewards you have claimed. When you claim a clear reward, the app sends that game’s shot record so the server can recalculate and check it; the server keeps only counts per day, stage, and result, without your account ID.</li>
           <li><strong>Cloud Save &amp; Device Linking</strong>: Coin counters, owned/equipped stones and boards, enhancement levels, stage stars, audio/haptics settings, device-link aliases, and short-lived link codes.</li>
           <li><strong>Wallet &amp; Gacha Data</strong>: Server-authoritative gem, ticket, and star-dust balances, pity counters, gacha stones and awakening levels, daily attendance, missions, and pass expiry.</li>
           <li><strong>Purchases</strong>: Product ID, store order/transaction ID, platform (Google Play / App Store / Steam), and timestamp for receipt verification and duplicate-grant prevention. Payment card details are handled solely by the respective store.</li>
-          <li><strong>Abuse Prevention</strong>: Transient IP rate-limit windows (up to 10 minutes) to prevent brute-force code guessing and spam.</li>
+          <li><strong>Abuse Prevention</strong>: Transient IP rate-limit windows (up to 10 minutes) to prevent brute-force code guessing and spam. To stop automated play, aggregate shot-input statistics (such as drag timing and speed), review flags on unusual records, and any account restriction status.</li>
+          <li><strong>Error Reports</strong>: When the app hits an error, it sends the error message, the screen where it happened, and the app build and platform. No account ID, IP address, or device ID is attached.</li>
           <li><strong>Advertising (Mobile Only)</strong>: Google AdMob SDK may collect advertising IDs (AAID/IDFA), approximate location (from IP), device diagnostics, and ad interaction data. No ads are shown on Steam. Players who purchased the ad-removal pack see no automatic ads (interstitials or banners); for them the ad SDK runs only when they choose to watch a rewarded ad.</li>
         </ul>
 
@@ -44,27 +48,48 @@
 
         <h3 id="deletion">3. Account Deletion</h3>
         <ul>
-          <li><strong>In-App</strong>: Open <strong>Settings → Delete Account</strong> and complete the two-step confirmation. This immediately deletes your server player record, cloud save, wallet/gacha data, online history, linked device aliases, live link/room codes, and queue entry, immediately revokes all existing session tokens, and wipes local save data and credentials.</li>
+          <li><strong>In-App</strong>: Open <strong>Settings → Delete Account</strong> and complete the two-step confirmation. This immediately deletes your server player record, nickname, rating and match history, cloud save and its recovery backups, wallet/gacha/attendance/mission data, Daily Shot and Weekly Challenge records, opponent records, Google/Apple sign-in links, abuse-review data and restriction status, linked device aliases, live link/room codes, and queue entry, immediately revokes all existing session tokens, and wipes local save data and credentials.</li>
           <li><strong>By Email</strong>: If you have already uninstalled the app, email <code>dlwodnjs2527@gmail.com</code> with your nickname or Steam ID to request deletion (processed within 7 days).</li>
         </ul>
 
         <h3>4. Retention &amp; Anonymised Purchase Ledger</h3>
         <ul>
-          <li>Active account data is retained until you delete your account. Link codes and friend room codes expire after 10 minutes; finished match instances auto-delete after 10 minutes.</li>
-          <li><strong>Anonymised Order Ledger</strong>: After account deletion, we retain only an <strong>anonymised, non-identifying ledger of past purchase order IDs</strong> (order ID, product ID, platform, timestamp — with player ID, nickname, and all personal identifiers permanently stripped) strictly for store refund/chargeback handling, receipt-replay fraud prevention, and statutory accounting compliance (up to 5 years where required by law).</li>
+          <li>Active account data is retained until you delete your account. The items below are deleted automatically after the stated period even if you keep your account.</li>
+          <li>Link codes and friend room codes expire after 10 minutes; finished match instances auto-delete after 10 minutes.</li>
+          <li>Opponent records: only the last 24 hours are used, and older entries are removed at your next match.</li>
+          <li>Daily recovery backups of cloud save and wallet: 30 days. Error reports: 30 days after the same error was last reported.</li>
+          <li>Daily Shot records and shot-input statistics: 90 days. Weekly Challenge records and resolved review flags: 180 days.</li>
+          <li><strong>Anonymised Order Ledger</strong>: After account deletion, we retain only an <strong>anonymised, non-identifying ledger of past purchase order IDs</strong> (order ID, product ID, platform, timestamp and what was granted — the player ID is removed or replaced with a value that cannot be linked back to you, and no nickname, IP address or other personal or account identifier is kept) strictly for store refund/chargeback handling, receipt-replay fraud prevention, and statutory accounting compliance (up to 5 years where required by law).</li>
         </ul>
 
         <h3>5. Third-Party Services</h3>
         <ul>
-          <li><strong>Cloudflare, Inc.</strong> — Workers &amp; Durable Objects hosting (cloud save, matchmaking, wallet).</li>
-          <li><strong>Google LLC</strong> — Google Play, Play Billing, Google AdMob, and UMP consent management.</li>
-          <li><strong>Apple Inc.</strong> — App Store, StoreKit, and App Tracking Transparency (ATT).</li>
+          <li><strong>Cloudflare, Inc.</strong> — Workers &amp; Durable Objects hosting (cloud save, matchmaking, wallet, sign-in links, Daily Shot/Weekly Challenge/opponent records, abuse-review data, error reports).</li>
+          <li><strong>Google LLC</strong> — Google Play, Play Billing (we check with Google that a purchase is genuine using its Google Play purchase token, and receive the list of refunded or cancelled purchases to take back what was granted), Google Sign-In (optional; Google-issued ID token), Google AdMob, and UMP consent management.</li>
+          <li><strong>Apple Inc.</strong> — App Store, StoreKit, Sign in with Apple (optional; Apple-issued ID token), and App Tracking Transparency (ATT).</li>
           <li><strong>Valve Corporation</strong> — Steam, Steamworks Authentication, and Steam Microtransactions.</li>
         </ul>
 
-        <h3>6. Children’s Privacy and Contact</h3>
+        <h3 id="transfer">6. International Transfers</h3>
+        <p>To provide the service, personal data is transferred abroad as shown below. Transfers happen over the network (encrypted HTTPS/WSS) whenever you use the app.</p>
+        <ul>
+          <li><strong>Cloudflare, Inc.</strong> (United States, and countries with Cloudflare data centers) — the server-side data in section 1 (anonymous ID, nickname, save, match, wallet and purchase records, sign-in links, Daily Shot, Weekly Challenge, opponent and clear records, abuse-review data, error reports, transient IP) — to run the game server and database — kept for the periods in section 4 and deleted with your account.</li>
+          <li><strong>Google LLC</strong> (United States) — Google Sign-In requests, Google Play purchase tokens and order details, advertising ID, device info, approximate location and ad interactions — for Google Sign-In, verifying Google Play purchases and checking refunds and cancellations, and showing ads (AdMob) — kept as set out in Google’s privacy policy.</li>
+          <li><strong>Apple Inc.</strong> (United States) — Sign in with Apple requests, in-app purchase details, tracking consent status — for Sign in with Apple, App Store purchases, and App Tracking Transparency — kept as set out in Apple’s privacy policy.</li>
+          <li><strong>Valve Corporation</strong> (United States) — Steam ID, authentication tickets, Steam order details — for Steam sign-in and Steam in-game purchases (PC version) — kept as set out in Valve’s privacy policy.</li>
+        </ul>
+        <p><strong>How to refuse, and what happens</strong></p>
+        <ul>
+          <li>The transfer to Cloudflare is required to run the game server. If you do not want it, you can stop using the app and <a href="#deletion">delete your account</a>; you will then not be able to use the service.</li>
+          <li>If you do not use Google Sign-In or Sign in with Apple, those transfers do not happen. You can use a device-link code instead.</li>
+          <li>If you do not buy anything (Google Play, App Store, Steam), no payment data is transferred, and you cannot buy paid items. Steam transfers happen only when you use the PC version.</li>
+          <li>Ads: you can refuse personalised ads in <strong>Settings → Privacy Options</strong> (UMP) and with iOS tracking permission (ATT); non-personalised ads are shown instead. Transfers needed to show ads cannot be refused, but after buying the ad-removal pack no automatic ads are shown.</li>
+        </ul>
+
+        <h3>7. Children’s Privacy, Privacy Officer and Contact</h3>
         <p>The game is not primarily designed for children under 13. We do not knowingly collect personal information from children.</p>
-        <p>For privacy questions or requests to access, correct or delete information, contact: <code>dlwodnjs2527@gmail.com</code></p>
+        <p>Privacy officer: the operator (same contact as below).</p>
+        <p>For privacy questions or requests to access, correct, delete or stop processing information, contact: <code>dlwodnjs2527@gmail.com</code></p>
       </article>
     </main>
     <footer>&copy; Jawen · Knockstone</footer>
