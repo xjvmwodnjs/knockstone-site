@@ -12,8 +12,11 @@
       <a class="brand" href="index.html">Knockstone</a>
       <div class="nav-links">
         <a href="index.html">Home</a>
-        <a href="probability-en.html">Drop rates and enhancement odds</a>
-        <a href="privacy-en.html">Privacy policy</a>
+        <a href="help-en.html">Help</a>
+        <a href="probability-en.html">Drop Rates</a>
+        <a class="active" aria-current="page" href="privacy-en.html">Privacy Policy</a>
+        <a href="terms-en.html">Terms</a>
+        <a href="refund-en.html">Refund Policy</a>
       </div>
     </nav>
     <main>
@@ -22,13 +25,13 @@
         <nav class="language-links" aria-label="Language"><a class="btn" href="privacy.html" lang="ko">한국어</a> <a class="btn btn-gold" href="privacy-en.html" lang="en" aria-current="page">English</a> <a class="btn" href="privacy-ja.html" lang="ja">日本語</a> <a class="btn" href="privacy-zh.html" lang="zh-Hans">简体中文</a></nav>
       </header>
       <article id="en" class="card">
-        <p class="meta">Effective December 13, 2026 (previous version: December 9, 2026) · Developer: Jawen</p>
+        <p class="meta">Effective January 1, 2027 (previous version: December 13, 2026) · Developer: Jawen</p>
         <p><strong>Knockstone</strong> (developed by Jawen) does not require email addresses, phone numbers, or real names to play. We process only the data below, which is needed to run the game, online multiplayer, cloud saves, in-app purchases, abuse prevention, and mobile advertising.</p>
 
         <h3>1. Data We Process</h3>
         <ul>
           <li><strong>Anonymous Account ID</strong>: A randomly generated 128-bit anonymous ID and a server-side hashed secret. On PC (Steam), we authenticate using your Steam ID (<code>steam:&lt;steamid&gt;</code>) via Steamworks.</li>
-          <li><strong>Google / Apple Sign-In Link (Optional)</strong>: If you link a Google or Apple account in Settings, the app sends the ID token issued by that sign-in service to our server for verification. The server stores only the provider (Google/Apple), that service’s account identifier (<code>sub</code>), and when the link was made, together with your game account. The ID token may contain account details such as your email address and name; the server handles them in memory only while verifying the token and does not store them.</li>
+          <li><strong>Google / Apple Sign-In Link (Optional)</strong>: If you link a Google or Apple account in Settings, the app sends the ID token issued by that sign-in service to our server for verification. The server stores only the provider (Google/Apple), that service’s account identifier (<code>sub</code>), and when the link was made, together with your game account. For Sign in with Apple, it also keeps an encrypted Apple token used only to end the link: when you delete your account, the server uses it to disconnect your Apple account and then erases it. The ID token may contain account details such as your email address and name; the server handles them in memory only while verifying the token and does not store them.</li>
           <li><strong>Nickname &amp; Match Data</strong>: Player-chosen nickname, Glicko-2 rating/tier, win/loss/draw totals, and recent ranked match summaries. For matches against other people, we keep the opponent’s account ID and match times for the last 24 hours only, to reduce rewards for repeated matches against the same opponent.</li>
           <li><strong>Daily Shot &amp; Weekly Challenge Records</strong>: For each Daily Shot number, when you first opened it, when you cleared it, the shots you used, and your stars. For the Weekly Challenge, when you opened, cleared, and claimed it.</li>
           <li><strong>Stage Clear Records</strong>: Stars per stage and which clear rewards you have claimed. When you claim a clear reward, the app sends that game’s shot record so the server can recalculate and check it; the server keeps only counts per day, stage, and result, without your account ID.</li>

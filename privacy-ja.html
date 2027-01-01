@@ -12,8 +12,11 @@
       <a class="brand" href="index.html">ノックストーン</a>
       <div class="nav-links">
         <a href="index.html">ホーム</a>
+        <a href="help-ja.html">ヘルプ</a>
         <a href="probability-ja.html">排出率と強化確率</a>
-        <a href="privacy-ja.html">プライバシーポリシー</a>
+        <a class="active" aria-current="page" href="privacy-ja.html">プライバシーポリシー</a>
+        <a href="terms-ja.html">利用規約</a>
+        <a href="refund-ja.html">返金・補償ポリシー</a>
       </div>
     </nav>
     <main>
@@ -22,12 +25,12 @@
         <nav class="language-links" aria-label="Language"><a class="btn" href="privacy.html" lang="ko">한국어</a> <a class="btn" href="privacy-en.html" lang="en">English</a> <a class="btn btn-gold" href="privacy-ja.html" lang="ja" aria-current="page">日本語</a> <a class="btn" href="privacy-zh.html" lang="zh-Hans">简体中文</a></nav>
       </header>
       <article class="card">
-<p class="meta">施行日：2026年12月13日（旧版：2026年12月9日） · 開発：Jawen</p>
+<p class="meta">施行日：2027年1月1日（旧版：2026年12月13日） · 開発：Jawen</p>
 <p>ノックストーンのプレイに、メールアドレス、電話番号、実名の登録は不要です。ゲーム、オンライン対戦、クラウドセーブ、購入確認、不正防止、モバイル広告の提供に必要な、以下の情報のみを処理します。</p>
 <h2>1. 処理する情報</h2>
 <ul>
 <li><strong>匿名アカウント</strong>：ランダムに生成した128ビットの匿名IDと、サーバーでハッシュ化して保持する秘密鍵。Steam版ではSteamworks認証にSteam ID（<code>steam:&lt;steamid&gt;</code>）を使用します。</li>
-<li><strong>Google・Appleログインの連携（任意）</strong>：設定でGoogleアカウントまたはAppleアカウントを連携すると、アプリはそのログインサービスが発行したIDトークンをサーバーに送って確認します。サーバーが保存するのは、ログインサービスの種類（Google・Apple）、そのサービスのアカウント固有番号（<code>sub</code>）、連携日時のみです。IDトークンにはメールアドレスや名前などのアカウント情報が含まれる場合がありますが、サーバーは確認の間だけメモリ上で処理し、保存しません。</li>
+<li><strong>Google・Appleログインの連携（任意）</strong>：設定でGoogleアカウントまたはAppleアカウントを連携すると、アプリはそのログインサービスが発行したIDトークンをサーバーに送って確認します。サーバーが保存するのは、ログインサービスの種類（Google・Apple）、そのサービスのアカウント固有番号（<code>sub</code>）、連携日時のみです。Appleでサインインの場合は、連携を解除するためのAppleのトークンも暗号化して保存し、アカウント削除時にそのトークンでAppleアカウントとの連携を解除してから消去します。IDトークンにはメールアドレスや名前などのアカウント情報が含まれる場合がありますが、サーバーは確認の間だけメモリ上で処理し、保存しません。</li>
 <li><strong>対戦</strong>：ニックネーム、Glicko-2レートとランク、勝敗・引き分け数、最近の対戦記録。人との対戦では、同じ相手との繰り返しの対戦で報酬を減らすため、相手のアカウントIDと対戦日時を直近24時間分のみ保持します。</li>
 <li><strong>今日の一局・週間チャレンジの記録</strong>：今日の一局の番号ごとに、初めて開いた日時、クリア日時、使ったショット数と星。週間チャレンジを開いた・クリアした・報酬を受け取った日時。</li>
 <li><strong>ステージのクリア記録</strong>：ステージごとの星と、クリア報酬の受け取り状況。クリア報酬を受け取るとき、アプリはその回のショット記録をサーバーに送り、サーバーが再計算して確認します。確認結果は日付・ステージ・結果ごとの件数としてのみ残し、アカウントIDは保存しません。</li>
