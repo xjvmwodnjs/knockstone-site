@@ -28,6 +28,13 @@ html {
   -webkit-text-size-adjust: 100%;
 }
 
+/* keep-all is for Korean; Chinese and Japanese break between characters */
+html:lang(zh),
+html:lang(ja) {
+  word-break: normal;
+  line-break: strict;
+}
+
 body {
   margin: 0;
   padding: 20px 14px 48px;
