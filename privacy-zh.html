@@ -25,42 +25,42 @@
         <nav class="language-links" aria-label="Language"><a class="btn" href="privacy.html" lang="ko">한국어</a> <a class="btn" href="privacy-en.html" lang="en">English</a> <a class="btn" href="privacy-ja.html" lang="ja">日本語</a> <a class="btn btn-gold" href="privacy-zh.html" lang="zh-Hans" aria-current="page">简体中文</a> <a class="btn" href="privacy-zht.html" lang="zh-Hant">繁體中文</a></nav>
       </header>
       <article class="card">
-<p class="meta">生效日期：2027 年 1 月 1 日（上一版本：2026 年 12 月 13 日） · 开发者：Jawen</p>
+<p class="meta">生效日期：2027 年 1 月 1 日（上一版本：2026 年 12 月 13 日） · 服务名称：弹石对决（Knockstone） · 开发者：Jawen · 译文已按韩文原文补全：2027 年 1 月 1 日</p>
 <p>游玩《弹石对决》无需提供电子邮箱、电话号码或真实姓名。我们仅处理下列信息，用于提供游戏、在线对战、云存档、购买验证、防止滥用和移动广告。</p>
 <h2>1. 处理的信息</h2>
 <ul>
-<li><strong>匿名账号</strong>：随机生成的 128 位匿名 ID 和仅以哈希形式保存在服务器上的密钥。Steam 版通过 Steamworks 验证登录，使用 Steam ID（<code>steam:&lt;steamid&gt;</code>）。</li>
-<li><strong>Google、Apple 登录关联（可选）</strong>：在设置中关联 Google 账号或 Apple 账号时，应用会把该登录服务签发的 ID 令牌发送到服务器进行验证。服务器只保存登录服务（Google 或 Apple）、该服务的账号唯一编号（<code>sub</code>）和关联时间。使用通过 Apple 登录时，服务器还会加密保存一个仅用于解除关联的 Apple 令牌；删除账号时，会用它解除与 Apple 账号的关联，然后将其清除。ID 令牌中可能含有电子邮箱、姓名等账号信息，服务器仅在验证期间于内存中处理，不会保存。</li>
+<li><strong>匿名账号</strong>：首次启动应用时随机生成的 128 位匿名 ID，以及仅以哈希形式保存在服务器上的密钥。PC（Steam）版通过 Steamworks 验证登录，使用 Steam ID（<code>steam:&lt;steamid&gt;</code>）。</li>
+<li><strong>Google、Apple 登录关联（可选）</strong>：在设置中关联 Google 账号或 Apple 账号时，应用会把该登录服务签发的 ID 令牌发送到服务器进行验证。服务器只将登录服务（Google 或 Apple）、该服务的账号唯一编号（<code>sub</code>）和关联时间随游戏账号一同保存。使用通过 Apple 登录时，服务器还会加密保存一个仅用于解除关联的 Apple 令牌；删除账号时，会用它解除与 Apple 账号的关联，然后将其清除。ID 令牌中可能含有电子邮箱、姓名等账号信息，服务器仅在验证期间于内存中处理，不会保存。</li>
 <li><strong>对战</strong>：玩家昵称、Glicko-2 评分与段位、胜负平统计、近期对战记录。与真人对战时，为减少与同一对手反复对战所得的奖励，我们只保留最近 24 小时内对手的账号 ID 和对战时间。</li>
 <li><strong>每日一局与每周挑战记录</strong>：每日一局每个编号的首次打开时间、通关时间、所用击球次数和星数；每周挑战的打开、通关和领取奖励时间。</li>
 <li><strong>关卡通关记录</strong>：各关卡的星数和通关奖励领取状态。领取通关奖励时，应用会把该局的击球记录发送到服务器重新计算核对；核对结果只按日期、关卡和结果保存次数，不保存账号 ID。</li>
-<li><strong>云存档与设备关联</strong>：金币、拥有及装备的棋子和棋盘、强化等级、关卡星星、音效与振动设置、设备关联别名、临时关联码。</li>
-<li><strong>钱包与抽卡</strong>：服务器管理的钻石、抽卡券、星尘余额、保底计数、抽得的棋子与觉醒等级、签到和任务进度、通行证到期日期。</li>
-<li><strong>购买</strong>：商品 ID、订单或交易 ID、平台、购买时间，用于验证凭据和防止重复发放。支付卡信息由相应商店处理。</li>
+<li><strong>云存档与设备关联</strong>：金币、拥有及装备的棋子和棋盘、强化等级、关卡星星、音效与振动设置、设备关联别名（alias）、临时关联码。</li>
+<li><strong>钱包与抽卡</strong>：服务器管理的钻石、抽卡券、星尘余额、抽卡保底计数、抽得的棋子与觉醒等级、签到和任务进度、月卡到期时间。</li>
+<li><strong>购买</strong>：商店商品 ID、交易或订单 ID、支付平台（Google Play / App Store / Steam）、支付时间，用于验证收据与交易并防止重复发放。信用卡号等支付方式信息不由开发者收集，而是由各商店直接处理。</li>
 <li><strong>防止滥用</strong>：为防止暴力猜码与垃圾请求，基于 IP 地址限流，最长保留 10 分钟的滑动窗口。为防止自动操作，保留击球操作统计（拖动时长、速度等汇总数值）、对异常记录的审核标记以及账号限制状态。</li>
 <li><strong>错误报告</strong>：应用出错时，会把错误内容、出错的画面、应用版本和平台发送到服务器，不附带账号 ID、IP 地址或设备 ID。</li>
-<li><strong>广告（仅移动端）</strong>：Google AdMob 可能处理广告标识符（AAID 或 IDFA）、基于 IP 的大致位置、设备与诊断信息、广告互动数据。Steam 版没有广告。已购买免广告功能的玩家不会看到自动弹出的广告（插页和横幅），只有在玩家主动选择观看激励广告时才会运行广告 SDK。</li>
+<li><strong>广告（仅移动端）</strong>：Google AdMob SDK 可能出于展示广告、频率限制、防止无效点击及诊断目的，处理广告标识符（AAID 或 IDFA）、基于 IP 的大致位置、设备与诊断信息、广告互动数据。PC（Steam）版没有广告。已购买免广告版的玩家不会看到自动弹出的广告（插页和横幅），只有在玩家主动选择观看激励广告时才会运行广告 SDK。</li>
 </ul>
 <h2>2. 广告同意</h2>
-<p>iOS 会在展示广告前通过 ATT 请求跟踪权限。拒绝后仍可正常游玩，广告将为非个性化广告。在欧洲经济区、英国等需要同意的地区，Google UMP 会展示同意表单。你可在<strong>设置 → 隐私设置</strong>随时更改选择。</p>
+<p>iOS 会在展示广告前通过 ATT（App Tracking Transparency）请求跟踪权限。拒绝后仍可正常游玩，只会展示非个性化广告。在欧洲经济区（EEA）、英国等需要同意的地区，Google UMP（User Messaging Platform）会展示同意表单。你可在<strong>设置 → 隐私设置</strong>随时更改选择。</p>
 <h2 id="deletion">3. 删除账号</h2>
-<p>打开<strong>设置 → 删除账号</strong>并完成两步确认。服务器上的玩家记录、昵称、评分、对战历史、云存档及其恢复备份、钱包、抽卡、签到、任务、每日一局与每周挑战记录、对手记录、Google 与 Apple 登录关联信息、滥用审核信息与账号限制状态、设备关联别名、有效关联码和房间码及匹配队列记录将立即删除。所有会话令牌立即失效，设备上的存档和凭据也会一并清除。</p>
+<p>在游戏内打开<strong>设置 → 删除账号</strong>并完成两步确认，即可立即永久删除账号。服务器上的玩家记录、昵称、评分与战绩、云存档及其恢复备份、钱包、抽卡、签到、任务、每日一局与每周挑战记录、对手记录、Google 与 Apple 登录关联信息、滥用审核信息与账号限制状态、已关联设备的别名（alias）、有效关联码和好友房间码及匹配队列记录将立即删除。所有会话令牌立即失效，设备上的存档和凭据也会一并清除。</p>
 <p>如果已卸载，可发邮件至 <code>dlwodnjs2527@gmail.com</code> 申请删除账号。我们可能要求提供昵称或 Steam ID 以核实身份，申请将在收到后 7 天内处理。</p>
 <h2>4. 保留期限与匿名订单记录</h2>
-<p>游戏与账号数据保留至账号删除。以下信息即使不删除账号，也会在期限届满后自动删除。</p>
+<p>游戏与账号数据保留至账号删除，收到删除请求时立即销毁。以下信息即使不删除账号，也会在期限届满后自动删除。</p>
 <ul>
 <li>设备关联码与好友房间码创建 10 分钟后失效。已结束的在线对战会话在 10 分钟后自动删除。</li>
 <li>对手记录：只使用最近 24 小时内的记录，更早的记录在下一次对战时删除。</li>
 <li>云存档与钱包的每日恢复备份：30 天。错误报告：同一错误最后一次报告后 30 天。</li>
 <li>每日一局记录和击球操作统计：90 天。每周挑战记录和已处理的审核标记：180 天。</li>
 </ul>
-<p>为处理退款、撤销或拒付，防止重复使用购买凭据，并履行法定交易记录保存义务，我们会单独保留匿名订单记录，仅含订单 ID、商品 ID、平台、购买时间和发放内容。该记录中的玩家 ID 会被删除或替换为无法再关联到你的值，昵称、IP 等其他个人及账号标识不予保留。法律要求时最长保留 5 年。</p>
+<p>即使账号已删除，为处理商店退款、撤销或拒付（争议），防止重复使用相同收据不当领取，并履行韩国《电子商务等消费者保护法》等相关法律规定的交易记录保存义务，我们会单独保留去标识化的付款记录，仅含订单 ID、商品 ID、平台、支付时间和发放内容。该记录中的玩家 ID 会被删除或替换为无法再关联到你的值，昵称、IP 等其他个人及账号标识不予保留。法律要求时最长保留 5 年。</p>
 <h2>5. 第三方服务</h2>
 <ul>
 <li><strong>Cloudflare, Inc.</strong>：服务器托管（Workers、Durable Objects）、云存档、在线匹配与钱包。涉及匿名 ID、昵称、存档、对战与钱包数据、登录关联信息、每日一局与每周挑战及对手记录、滥用审核信息、错误报告，以及限流用临时 IP。</li>
-<li><strong>Google LLC</strong>：Google Play 分发、Play Billing（使用 Google Play 购买令牌核实购买是否真实，并获取已退款或已取消的购买列表以收回已发放内容）、Google 登录（可选）、AdMob、UMP。涉及交易（购买令牌、订单 ID、商品 ID）、Google 签发的 ID 令牌、AAID、设备与诊断信息及广告同意状态。</li>
-<li><strong>Apple Inc.</strong>：App Store 分发、StoreKit、通过 Apple 登录（可选）、ATT。涉及交易、Apple 签发的 ID 令牌、跟踪同意状态及获准时的 IDFA。</li>
-<li><strong>Valve Corporation</strong>：Steam 分发、Steamworks 登录认证与 Steam 游戏内购买。涉及 Steam ID、认证票据和交易订单信息。</li>
+<li><strong>Google LLC</strong>：Google Play 分发、应用内购买（Play Billing：使用 Google Play 购买令牌核实购买是否真实，并获取已退款或已取消的购买列表以收回已发放内容）、Google 登录（可选）、广告（AdMob）、同意管理（UMP）。涉及交易（购买令牌、订单 ID、商品 ID）、Google 签发的 ID 令牌、AAID、设备与诊断信息及广告同意状态。</li>
+<li><strong>Apple Inc.</strong>：App Store 分发、应用内购买（StoreKit）、通过 Apple 登录（可选）、ATT。涉及交易、Apple 签发的 ID 令牌、跟踪同意状态及获准时的 IDFA。</li>
+<li><strong>Valve Corporation</strong>：Steam 分发、Steam 登录认证（ISteamUserAuth / Steamworks）与 Steam 游戏内购买（ISteamMicroTxn）。涉及 Steam ID、认证票据和交易订单信息。</li>
 </ul>
 <h2 id="transfer">6. 个人信息的跨境传输</h2>
 <p>为提供服务，我们会按下列方式将个人信息传输至境外。传输在你使用应用期间通过网络（加密的 HTTPS 或 WSS 通信）随时进行。</p>
@@ -75,10 +75,10 @@
 <li>向 Cloudflare 的传输是运营游戏服务器所必需的。如不希望传输，你可以停止使用应用并<a href="#deletion">删除账号</a>，此后将无法使用本服务。</li>
 <li>不使用 Google 登录或通过 Apple 登录，就不会发生相应传输。你可以改用设备关联码。</li>
 <li>不进行购买（Google Play、App Store、Steam），就不会传输支付信息，但将无法购买付费商品。与 Steam 相关的传输只在使用 PC 版时发生。</li>
-<li>广告：可在<strong>设置 → 隐私设置</strong>（UMP）和 iOS 跟踪许可（ATT）中拒绝个性化广告，届时将展示非个性化广告。展示广告所需的传输无法拒绝，但购买免广告功能后不会再自动弹出广告。</li>
+<li>广告：可在<strong>设置 → 隐私设置</strong>（UMP）和 iOS 跟踪许可（ATT）中拒绝个性化广告，届时将展示非个性化广告。展示广告所需的传输无法拒绝，但购买免广告版后不会再自动弹出广告。</li>
 </ul>
 <h2>7. 儿童隐私、个人信息保护负责人与联系</h2>
-<p>本游戏的主要受众并非 13 岁以下儿童，我们不会故意收集儿童个人信息。个人信息保护负责人为运营者（联系方式同下）。如需查询、更正或删除个人信息，或有其他隐私问题，请联系 <code>dlwodnjs2527@gmail.com</code>。</p>
+<p>本游戏的主要受众并非 13 岁以下儿童，我们不会故意收集儿童个人信息。个人信息保护负责人为运营者（联系方式同下）。如需查询、更正、删除或停止处理个人信息，或有其他隐私问题，请联系 <code>dlwodnjs2527@gmail.com</code>。</p>
 </article>
 
     </main>
